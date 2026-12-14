@@ -1,5 +1,9 @@
 # Project Instructions
 
+## Environment
+
+Tools and tasks are defined in `mise.toml`.
+
 ## Manuscript Writing Rules
 
 These rules apply only to the manuscript files (`*.qmd`).

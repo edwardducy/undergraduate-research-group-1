@@ -1,12 +1,9 @@
 [tools]
 python = "3.12"
-uv = "latest"
 typst = "latest"
 pandoc = "latest"
 "aqua:quarto-dev/quarto-cli" = "latest"
 
 [tasks.build-figures]
 description = "Compile Typst figures to PDF"
-run = "uv run python scripts/build_figures.py"
-
-
+run = "python scripts/build_figures.py"

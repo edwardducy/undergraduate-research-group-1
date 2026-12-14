@@ -1,7 +1,0 @@
-[project]
-name = "thesis-v2"
-version = "0.1.0"
-description = "Literature processing and writing workspace"
-requires-python = ">=3.12"
-dependencies = []
-
