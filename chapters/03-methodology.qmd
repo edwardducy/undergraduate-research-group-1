@@ -174,7 +174,7 @@ Functional testing starts once the prototype is built. Each of the eight use cas
 | Isaiah Raphael Almuena | Annotator | Assigns a humanitarian category to every post in the practice batches and the sample |
 | Prinz Edward Ducyogen | Data Lead and Developer | Collects the posts, writes the annotation guidelines, runs GLiNER, builds and trains the models, and builds the prototype |
 | Carlo Miguel Geronimo | Annotator | Assigns a humanitarian category to every post in the practice batches and the sample |
-| Kyle Uri Gabriel Lu | Project Manager and Developer | Plans the schedule, works with the adviser and the adjudicator, builds and trains the models, and analyzes the results |
+| Kyle Uri Gabriel Lu | Project Manager and Developer | Plans the schedule, works with the advisor and the adjudicator, builds and trains the models, and analyzes the results |
 | Yngwie Sebastian Patricio | Tester | Writes and runs the tests of the benchmarking system and the prototype |
 
 : Researcher Roles {#tbl-roles tbl-colwidths="[32,22,46]"}

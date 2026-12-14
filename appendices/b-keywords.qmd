@@ -89,7 +89,6 @@
 
 : Posts Matching the Keywords by Collection Window {#tbl-frame-counts tbl-colwidths="[35,40,25]"}
 
-
 | Step | Action |
 |:-----|:----------------------------------------|
 | 1 | The share of the day is taken from the daily counts of matching posts |
