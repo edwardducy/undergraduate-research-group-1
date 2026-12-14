@@ -156,9 +156,7 @@
     }
     set block(spacing: 0pt)
     block(breakable: false, [#table(..args, ..head, ..cells.slice(0, keep))<ceu-rebuilt>])
-    [#table(..args, stroke: (x, y) => (
-      left: 0.5pt, right: 0.5pt, bottom: 0.5pt, top: if y == 0 { none } else { 0.5pt },
-    ), ..cells.slice(keep))<ceu-rebuilt>]
+    [#table(..args, ..cells.slice(keep))<ceu-rebuilt>]
   }
 
   show math.equation.where(block: true): set block(above: line-gap, below: line-gap)
