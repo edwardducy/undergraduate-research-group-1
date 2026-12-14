@@ -249,7 +249,7 @@
     "doi": null,
     "summary": "Introduces TLUnified, a large-scale Filipino pretraining corpus that is larger and more topically varied than the earlier WikiText-TL-39, built from news and other sources with filters for non-Latin text, sentence length, punctuation, and word length, and pretrains RoBERTa base and large models on it. Evaluates the models against earlier Filipino BERT and ELECTRA models on the Filipino Hatespeech dataset (10,000 election tweets), the Filipino Dengue dataset (4,000 tweets recast as 32-class classification), and a regenerated NewsPH-NLI (natural language inference) Medium set that avoids overlap with the pretraining data. RoBERTa large improved test accuracy over the best earlier models by 4.07% on hate speech, 5.3% on dengue, and 4.04% on NLI, with an average gain of 4.47%. RoBERTa large outperformed RoBERTa base only marginally (0.09 to 0.9 points), which the paper attributes to the pretraining corpus still being too small to use the capacity of the large model.",
     "arxiv_id": "2111.06053",
-    "url": "https://aclanthology.org/2022.lrec-1.701"
+    "url": "https://aclanthology.org/2022.lrec-1.703"
   },
   {
     "citation_key": "herrera2022tweettaglish",
@@ -267,7 +267,7 @@
     "doi": null,
     "summary": "Introduces TLUnified-NER, a publicly available gold-standard Tagalog named entity recognition dataset of about 7.8k documents drawn mainly from news text in the TLUnified corpus and annotated iteratively by three native speakers for Person, Organization, and Location. Inter-annotator agreement reached a Cohen's kappa of 0.81 on all tokens, 0.65 on annotated tokens only, and 0.91 F1. Benchmarks spaCy's transition-based parser with different embeddings, where RoBERTa Tagalog reached the best overall F1 (90.34), followed by fastText (88.90), XLM-RoBERTa (88.03), and multilingual BERT (87.40), and most errors involved Location and Organization tags. Models trained on TLUnified-NER transferred to WikiANN better than the reverse, and WikiANN's silver labels agreed poorly with a reannotated version. Zero-shot large language models scored lower, with GPT-4 at 65.89 F1. Notes that the corpus is mostly news, so its domain is limited, and that only a transition-based parser was benchmarked, and plans a finer-grained tag set and other Philippine languages.",
     "arxiv_id": "2311.07161",
-    "url": "https://aclanthology.org/2023.sealp-1.3/"
+    "url": "https://aclanthology.org/2023.sealp-1.2/"
   },
   {
     "citation_key": "pagasa2026cyclone",
