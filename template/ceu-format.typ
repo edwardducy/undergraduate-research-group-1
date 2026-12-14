@@ -9,10 +9,7 @@
 #let front-matter(abstract: none) = {
   let title(t) = block(width: 100%, below: line-gap, align(center, strong(t)))
 
-  // The abstract is the first roman-numbered page (i), so the table of
-  // contents and the lists after it start at ii.
   [#title[ABSTRACT]<abstract-page>]
-  // APA sets the abstract as one block paragraph without a first-line indent.
   if abstract != none {
     set par(first-line-indent: 0in)
     abstract
@@ -84,9 +81,14 @@
     numbering: none,
   )
 
-  set text(font: "Times New Roman", size: 12pt, lang: "en", region: "US")
-
-  set text(top-edge: 1em, bottom-edge: 0em)
+  set text(
+    font: "Times New Roman",
+    size: 12pt,
+    lang: "en",
+    region: "US",
+    top-edge: 1em,
+    bottom-edge: 0em,
+  )
   set par(
     leading: line-gap,
     spacing: line-gap,
@@ -121,8 +123,10 @@
     }
   }
 
-  set figure(numbering: n => numbering("1.1", counter(heading).get().first(), n))
-  set figure(gap: line-gap)
+  set figure(
+    numbering: n => numbering("1.1", counter(heading).get().first(), n),
+    gap: line-gap,
+  )
   show figure: set block(above: line-gap, below: line-gap)
   show figure.where(kind: "quarto-float-tbl"): set block(breakable: true)
   show figure.caption: it => align(left, block(width: 100%, sticky: true)[
@@ -172,8 +176,6 @@
   body
 }
 
-// Quarto calls this for the book's appendices. Headings are lettered, and
-// tables and figures are numbered A1, A2, and so on, as APA 7 requires.
 #let appendices(title, doc, hide-parent: false) = {
   appendix-state.update(title)
   counter(heading).update(0)
