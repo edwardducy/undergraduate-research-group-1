@@ -20,7 +20,6 @@
 #let use-case-width = 1.9in
 
 #let left-tip(pos) = (rel: (-use-case-width / 2, 0pt), to: pos)
-#let right-tip(pos) = (rel: (use-case-width / 2, 0pt), to: pos)
 
 #let use-case(pos, body) = node(
   pos,
@@ -32,7 +31,6 @@
   fill: luma(96%),
 )
 
-// Each use case with the actors linked to it, in the order of the use case table.
 #let cases = (
   [View posts on a map],
   [View posts in a table],
