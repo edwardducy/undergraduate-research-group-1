@@ -1,4 +1,4 @@
-#import "figure-style.typ": *
+#import "_style.typ": *
 #show: figure-style
 
 #let part-width = 1.75in

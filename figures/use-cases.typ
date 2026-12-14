@@ -1,4 +1,4 @@
-#import "figure-style.typ": *
+#import "_style.typ": *
 #show: figure-style
 
 #let stick-figure = box(width: 0.3in, height: 0.42in, {

@@ -36,17 +36,17 @@ book:
     - Yngwie Sebastian Patricio
   chapters:
     - index.qmd
-    - 01-introduction.qmd
-    - 02-literature.qmd
-    - 03-methodology.qmd
+    - chapters/01-introduction.qmd
+    - chapters/02-literature.qmd
+    - chapters/03-methodology.qmd
     - references.qmd
   appendices:
-    - appendix-a-annotation.qmd
-    - appendix-b-keywords.qmd
-    - appendix-c-training-settings.qmd
-    - appendix-d-unit-tests.qmd
-    - appendix-e-integration-tests.qmd
-    - appendix-f-functional-tests.qmd
+    - appendices/a-annotation.qmd
+    - appendices/b-keywords.qmd
+    - appendices/c-training-settings.qmd
+    - appendices/d-unit-tests.qmd
+    - appendices/e-integration-tests.qmd
+    - appendices/f-functional-tests.qmd
 
 format:
   typst:

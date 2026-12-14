@@ -1,4 +1,4 @@
-#import "figure-style.typ": *
+#import "_style.typ": *
 #show: figure-style
 
 #let dashed = (thickness: 0.8pt, dash: "dashed")

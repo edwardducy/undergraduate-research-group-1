@@ -64,11 +64,11 @@ This study is grounded in the theory of multi-task learning of Caruana [-@caruan
 
 The conceptual framework of this study consists of the research paradigm in @fig-research-paradigm and the design of the multi-task model in @fig-artifact. It centers on two comparisons, one among the 13 multi-task optimizers and one between the final multi-task model and the single-task models.
 
-![Research Paradigm](figures/fig-1-1-research-paradigm.pdf){#fig-research-paradigm}
+![Research Paradigm](../figures/research-paradigm.pdf){#fig-research-paradigm}
 
 @fig-research-paradigm follows the Input-Process-Output (IPO) model. The inputs are the Taglish posts, the humanitarian categories of HumAID, the entity types of HUMAID-NER, the pretrained transformer encoder, the 13 multi-task optimizers, and the laptop used for training. The process has four steps, each answering one research question. First, the dataset and the multi-task model are designed and built (RQ2). Second, a single-task model is trained for each task to measure the baseline F1-scores (RQ1). Third, the 13 multi-task optimizers are compared, and the optimizer of the final multi-task model is selected based on negative transfer (RQ3). Fourth, the final multi-task model is compared with the single-task models (RQ4). The outputs are the dataset, the final multi-task model, and the comparison of the 13 multi-task optimizers.
 
-![Multi-Task Model](figures/fig-1-2-artifact.pdf){#fig-artifact}
+![Multi-Task Model](../figures/artifact.pdf){#fig-artifact}
 
 @fig-artifact shows how the multi-task model processes an example post. One pretrained transformer encoder is shared by both tasks and reads the post once. The classification head uses the output for the whole post to assign a humanitarian category, and the NER head uses the output for each token to mark the entities. The dashed lines show the steps that occur only during training. Each head produces a loss, which measures how far its predictions are from the correct labels. The multi-task optimizer uses the two losses to update the shared encoder so that the model improves on both tasks.
 

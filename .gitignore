@@ -8,14 +8,8 @@ papers/pdf/
 credentials.json
 token.json
 service_account.json
+**/*.quarto_ipynb
+figures/*.pdf
+/data/
 
 /.quarto/
-**/*.quarto_ipynb
-
-figures/*.pdf
-
-/data/
-drafts/section-3.9-test-plan-draft.md
-drafts/appendix-d3-optimizer-unit-tests.md
-.gitignore
-_quarto.yml

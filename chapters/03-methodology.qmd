@@ -96,13 +96,13 @@ The benchmarking system has six parts arranged as a data pipeline. Post collecti
 
 The prototype web application has five parts. The post stream replays the posts of the test set one after another, as if they were arriving during a tropical cyclone. Test posts are used because the final multi-task model has not seen them in training and because replaying them needs no connection to the X API. The server, built with FastAPI, holds the final multi-task model and labels each arriving post with its humanitarian category and its entities. It then looks up each LOCATION entity in the place list, a stored list of Philippine provinces, cities, municipalities, and barangays with their coordinates, to find where the post belongs on the map. A post whose location is not in the list, or matches more than one place, is not placed on the map and appears only in the table. The server stores each post with its labels and coordinates in the database, which is PostgreSQL. The web interface, built with React, runs in a web browser and shows the stored posts on a map and in a table. The map is drawn from a stored file of Philippine boundaries, so no part of the prototype sends posts to an outside service.
 
-![System Architecture of the Benchmarking System and the Prototype Web Application](figures/fig-3-1-system-architecture.pdf){#fig-system-architecture}
+![System Architecture of the Benchmarking System and the Prototype Web Application](../figures/system-architecture.pdf){#fig-system-architecture}
 
 ### Use Cases
 
 The prototype is a minimum viable product. It is not a complete system for disaster response, but it has the features needed to demonstrate how the labels of the final multi-task model could support decisions on where help and resources are needed. Each use case is one feature that the responder can perform. @fig-use-cases shows the eight use cases, and @tbl-usecases describes them. The responder is the only actor, because the stream of posts is already connected and needs no action from a user. The prototype is designed for responders, but it is not deployed or tested with them (Section 3.9). The final multi-task model only suggests the category and the entities of each post, and the responder decides which posts to act on, so an error of the model does not become a final decision.
 
-![Use Case Diagram of the Prototype Web Application](figures/fig-3-2-use-cases.pdf){#fig-use-cases}
+![Use Case Diagram of the Prototype Web Application](../figures/use-cases.pdf){#fig-use-cases}
 
 | Use Case | Description |
 |:--------------------|:----------------------------------------------|
